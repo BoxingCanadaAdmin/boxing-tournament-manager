@@ -1,0 +1,82 @@
+# Publishes a GitHub release whenever a new plugin zip lands on main.
+# tournament.boxingcanada.org installs the latest release automatically (Ring › Updates).
+#
+# To release: replace boxing-tournament-manager-X.Y.Z.zip on main with the new zip (its top folder must be
+# "boxing-tournament-manager", with Version: and BTM_VERSION set to X.Y.Z), and put the plain-English change
+# note in RELEASE_NOTES.md. Merge to main: the release vX.Y.Z is created with the zip attached.
+# If a release for that version already exists, nothing happens.
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: ['boxing-tournament-manager-*.zip', 'RELEASE_NOTES.md', '.github/workflows/release.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find the zip and read its version
+        id: ver
+        run: |
+          set -euo pipefail
+          ZIPS=$(ls boxing-tournament-manager-*.zip 2>/dev/null || true)
+          if [ "$(echo "$ZIPS" | grep -c . || true)" != "1" ]; then
+            echo "::error::Expected exactly one boxing-tournament-manager-X.Y.Z.zip at the top of main, found: ${ZIPS:-none}"
+            exit 1
+          fi
+          ZIP="$ZIPS"
+          NAMEVER=$(echo "$ZIP" | sed -E 's/^boxing-tournament-manager-(.+)\.zip$/\1/')
+          mkdir -p check && unzip -q "$ZIP" -d check
+          MAIN=check/boxing-tournament-manager/boxing-tournament-manager.php
+          if [ ! -f "$MAIN" ]; then
+            echo "::error::$ZIP must contain boxing-tournament-manager/boxing-tournament-manager.php"
+            exit 1
+          fi
+          HEADER=$(grep -m1 -E '^\s*\*\s*Version:' "$MAIN" | awk '{print $NF}' | tr -d '\r')
+          CONST=$(grep -m1 "define( 'BTM_VERSION'" "$MAIN" | sed -E "s/.*'BTM_VERSION', '([^']+)'.*/\1/")
+          echo "file=$NAMEVER header=$HEADER constant=$CONST"
+          if [ "$HEADER" != "$CONST" ] || [ "$HEADER" != "$NAMEVER" ]; then
+            echo "::error::Zip name ($NAMEVER), Version: header ($HEADER) and BTM_VERSION ($CONST) must all match"
+            exit 1
+          fi
+          echo "version=$HEADER" >> "$GITHUB_OUTPUT"
+          echo "zip=$ZIP" >> "$GITHUB_OUTPUT"
+
+      - name: Skip if already released
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "v${{ steps.ver.outputs.version }}" >/dev/null 2>&1; then
+            echo "Release v${{ steps.ver.outputs.version }} already exists; nothing to do."
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Lint PHP
+        if: steps.check.outputs.exists == 'false'
+        run: find check -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+
+      - name: Publish release
+        if: steps.check.outputs.exists == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s RELEASE_NOTES.md ]; then cp RELEASE_NOTES.md notes.md; else git log -1 --format=%B > notes.md; fi
+          gh release create "v${{ steps.ver.outputs.version }}" "${{ steps.ver.outputs.zip }}" \
+            --target "$GITHUB_SHA" \
+            --title "v${{ steps.ver.outputs.version }}" \
+            --notes-file notes.md \
+            --latest
