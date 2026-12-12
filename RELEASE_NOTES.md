@@ -1,0 +1,1 @@
+Master supervisor: new Theme switch (Light | Dark) in the page header, next to Layout. The choice is saved on each computer, like Screens and Layout. Dark mode uses the same palette as the live score screen's dark mode; the small live screen views keep their own look. French: Thème / Clair / Sombre.
