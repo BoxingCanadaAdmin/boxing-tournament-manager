@@ -1,1 +1,1 @@
-Every NSO Administrator in the Members area can now manage Judging practice: add, change and remove training videos, see draft videos, and see every judge's practice scores (the "All judges" tab). Before, this needed the NSO Staff role on their website login. Nothing else changes.
+Tournaments now appear at the top of the WordPress admin side menu (above Dashboard, after Boxing Canada Portal) and the menu is renamed "Boxing Canada Tournaments" (French: "Tournois de Boxe Canada"). Nothing else changes.
