@@ -1,5 +1,5 @@
-Competitions is now the one place to create events: the Member Portal's Create New Event button opens the new event window here. NSO and PTSO Administrators of the Member Portal can create events; unless they already manage every event, they organize, see and change only the ones they create.
+Every event now has a list of Event administrators on its Setup tab (Event & officials). Add as many people as you need, by name, member number or email address, and remove them there; they can be emailed the sign-in link. Each one can open and manage that event only.
 
-The new event window now asks for the age categories: Elite, U23, U19, U17, U15, U13, Masters and Para, plus any other you add. When you add an athlete by hand, the weight classes of their age category are suggested (U23 has the same ones as Elite).
+NSO Administrators are always administrators of every event. They are shown on the list, do not need to be added and cannot be removed. This now includes people who are NSO Administrators in the Member Portal but had no separate tournament role.
 
-On the sanction request form, Youth Men and Women are now U19 Men and Women, and Junior Boys and Girls are now U17 Men and Women. U23 and Para were added, and applicants can add other age categories and weights. Requests saved before show the new names.
+The person who creates an event is its first administrator (PTSO Administrators included). Organizers already assigned to an event keep their access. In the WordPress dashboard, "Event organizers" is now "Event administrators" and also accepts several people for each event.
