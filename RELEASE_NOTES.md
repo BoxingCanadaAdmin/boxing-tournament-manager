@@ -1,3 +1,1 @@
-NSO Administrators can now add anyone as an administrator of an event, including people who have not activated their Boxing Canada account yet. When "Email them the sign-in link" is ticked, those people are also emailed the link to activate their account, which they need before they can sign in.
-
-When someone cannot be added, the app now says why and what to do (for example, no email address on file). Before, it only said "conflict".
+The competition menu (Setup, Registrations, Check-in and so on) wraps onto more lines again when the browser window is narrow, so in simple view every tab stays visible. Before, the tabs that did not fit were pushed out of sight to the right.
