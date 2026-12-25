@@ -1,6 +1,5 @@
-New: Simulation is now its own section in Setup, after Logos & sponsors.
+Changed: managing every event is now a separate access, NSO Event Administrator (needs Portal 0.7.0).
 
-- Run the whole rehearsal from there: check the Setup, registrations, check-in, draw, schedule, daily medical and weigh-in, officials and live scoring, one step after the other without leaving the page.
-- Each step has a link to its own tab, to see the results there. On the other tabs, "Back to Setup › Simulation" brings you back.
-- "Simulate this competition" is no longer shown on top of the other Setup sections.
-- An event that already has registered boxers still cannot be simulated; the section now says so.
+- NSO Administrators of the Member Portal no longer manage every event automatically. They manage the events they create or are added to.
+- NSO Event Administrators manage every event. They are chosen in the Member Portal: Registered Participants, Administrators, or when adding an administrator.
+- Website administrators and NSO Staff accounts still manage every event.
