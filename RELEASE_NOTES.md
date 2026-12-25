@@ -1,5 +1,4 @@
-Changed: managing every event is now a separate access, NSO Event Administrator (needs Portal 0.7.0).
+Changed: on Plan › Registrations, "Remote judge" under Add manually is only shown when remote judging is open for the event.
 
-- NSO Administrators of the Member Portal no longer manage every event automatically. They manage the events they create or are added to.
-- NSO Event Administrators manage every event. They are chosen in the Member Portal: Registered Participants, Administrators, or when adding an administrator.
-- Website administrators and NSO Staff accounts still manage every event.
+- Turn it on in Plan › Setup › Rules & formats: "Remote judging is open for this event".
+- When it is off, the list of registered remote judges stays on the page and says where to turn it on. Remote judges already registered are kept.
