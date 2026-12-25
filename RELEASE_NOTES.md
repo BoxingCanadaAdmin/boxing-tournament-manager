@@ -1,4 +1,4 @@
-New: open a coach's Locker profile in one click.
+New: "Safe Sport Training" counts as a Safe Sport credential wherever The Locker lists it.
 
-- On Plan › Registrations, every coach with an NCCP # now has a "Locker profile" button under the number. It opens that coach's page in The Locker (thelocker.coach.ca) in a new tab.
-- The button follows the NCCP # on the registration: change the number and the button opens the new one. A coach with no NCCP # has no button until you add it.
+- The coach check on Plan › Registrations now accepts Safe Sport Training from any part of a coach's Locker record: an NCCP module (as before), a professional development (non-NCCP) course or an event, in English or French. The Portal (0.7.1) reads it the same way.
+- Results already saved with a registration don't change by themselves: press "Check all with the Portal" to refresh them.
