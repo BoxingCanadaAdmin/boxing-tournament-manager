@@ -1,6 +1,4 @@
-New: remove several athletes, coaches or officials at once.
+New: open a coach's Locker profile in one click.
 
-- Every athlete, coach and remote judge on Plan › Registrations, and every official on the roster (Plan › Officials), now has a checkbox. The checkbox in the header selects everyone on that list.
-- As soon as someone is ticked, a bar shows how many are selected, with "Remove selected" and "Clear". It stays in view while you scroll a long list.
-- Before anything is removed, the names are listed and you confirm.
-- People removed this way can be restored from the "removed" list under each table. Removed officials now have that list too; before, they could not be brought back.
+- On Plan › Registrations, every coach with an NCCP # now has a "Locker profile" button under the number. It opens that coach's page in The Locker (thelocker.coach.ca) in a new tab.
+- The button follows the NCCP # on the registration: change the number and the button opens the new one. A coach with no NCCP # has no button until you add it.
