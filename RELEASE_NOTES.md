@@ -1,4 +1,4 @@
-Judging practice: "All judges" is for NSO staff and NSO Administrators only, also when one of them uses the Portal as an Official.
+Judging practice: "Import bouts from a file" can add several bouts from one YouTube video, such as a full day of a competition.
 
-- Individual judges see only their own scores (as before).
-- An NSO Administrator who is also an official and switches to Official in the Portal now gets the same page as any judge: no "All judges" tab, no results of other judges on the training videos, and no video editing. Switch back to NSO Administrator to see them again.
+- Before, only the first bout of a long video was added. Now every bout in the file is added, as a draft.
+- A bout already in the library (same video, same time in the video) is still left as it is.
