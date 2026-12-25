@@ -1,5 +1,5 @@
-Judging practice is simpler to read.
+Judging practice: add many training videos at once.
 
-- The "Remote judging / Practice" heading above the tabs is gone: the Portal already names the page.
-- The "Judge an event" tab is now "Practice judging" (French: "S'exercer à juger").
-- The English / Français switch inside the page is gone. The one in the site header sets the language, in the Portal and when the page is opened in its own window.
+- Training videos (NSO staff) has a new "Import bouts from a file" button. The file holds the bouts read from the YouTube videos: title, red and blue corner, start and end of each round, and every judge's score per round.
+- Imported videos are always added as drafts, so judges do not see them until you publish them. A YouTube video already in the library is skipped, never changed.
+- Each draft in the list now has a Publish button, so a checked video can be published without opening the form.
