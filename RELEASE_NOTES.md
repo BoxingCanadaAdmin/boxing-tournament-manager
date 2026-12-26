@@ -1,4 +1,4 @@
-Judging practice works with the Member Portal's "View as" and access settings.
+Judging practice: "All judges" shows each judge's name instead of an anonymous code.
 
-- When an NSO Administrator views the portal as someone, Judging practice opens as that person: a judge's tabs only, their own scores, and nothing is saved. It works for people who haven't activated their account yet.
-- With Portal 0.13.0, who has Judging practice is set in the Portal's Sections by type of access.
+- The names are in the judges' table, on each judge's page, in the chart and in the CSV download, for NSO staff and NSO Administrators.
+- Judges still see only their own scores.
