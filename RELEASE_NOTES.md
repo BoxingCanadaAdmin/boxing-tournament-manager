@@ -1,4 +1,5 @@
-Judging practice opens on the training videos. The "Practice judging" tab is gone.
+Judging practice: filter the training videos by National or International.
 
-- Judges practise on the training videos. Scoring an event live, or picking a finished bout of an event to replay, is no longer offered.
-- Scores already given on events stay in My scores and All judges. From My scores, a judge can still score one of those bouts again.
+- National: the boxers represent a province or a club. International: they represent a country, even when the event is in Canada.
+- Videos already in the list get their type by themselves when the boxers' names end with a province or a country, such as "(QC)" or "(CAN)".
+- NSO staff see "Type not set" on any other video, and can choose its type with Edit.
