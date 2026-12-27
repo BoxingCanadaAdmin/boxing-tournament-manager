@@ -1,6 +1,4 @@
-Competitions fits the phone: nothing to zoom, nothing to scroll sideways.
+Judging practice opens on the training videos. The "Practice judging" tab is gone.
 
-- Public pages: events, draw sheets, schedule, results and medals are laid out for the width of a phone. Draw sheets open with one category at a time.
-- 24-hour pre-bout form: each question has its Yes and No beside it, so the form is about half as long.
-- Judging practice and sanction requests: larger fields and buttons, and the tabs share one switch.
-- Actions that were text links are now buttons.
+- Judges practise on the training videos. Scoring an event live, or picking a finished bout of an event to replay, is no longer offered.
+- Scores already given on events stay in My scores and All judges. From My scores, a judge can still score one of those bouts again.
