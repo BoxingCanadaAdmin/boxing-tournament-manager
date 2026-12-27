@@ -1,1 +1,1 @@
-Judging practice: new introduction text above the training videos, in English and French.
+Judging practice: the training videos no longer mention a "reference card" or "reference judges". The wording is now the bout's actual judgement, actual judges and actual result, in English and French.
