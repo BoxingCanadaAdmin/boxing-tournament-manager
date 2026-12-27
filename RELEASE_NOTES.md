@@ -1,1 +1,1 @@
-Judging practice: in the results by judging level, the Pass, Strong Pass and High Performance marks are each on their own line.
+Judging practice: when you add or edit a training video, each score on the reference card is red or blue, for the corner the judge gave the round to. The colour changes as soon as you pick another score.
