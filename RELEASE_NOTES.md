@@ -1,1 +1,1 @@
-Judging practice, Tracking the panel chart: a new Decision line shows who would have won, and by what score, if the bout had ended after each round. The line that was called Consensus is now called Average (the average of the judges' cards) and is dotted.
+Judging practice: the result of a training video now follows the live scoring rule for even cards. The vote goes to the boxer who was given both rounds 1 and 2 on that card, so the Result tab matches the Decision line on the chart.
