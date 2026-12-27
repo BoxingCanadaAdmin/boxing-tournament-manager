@@ -1,1 +1,1 @@
-Judging practice: in the "Agreement and margin" graph the vertical axis is turned over, so the best corner is now the top right (many rounds with the majority, small final gap). The corner names and the text under the graph follow.
+Judging practice: in the results by judging level, the Pass, Strong Pass and High Performance marks are each on their own line.
