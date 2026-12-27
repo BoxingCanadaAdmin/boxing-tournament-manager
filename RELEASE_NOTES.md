@@ -1,1 +1,1 @@
-Judging practice: when you add or edit a training video, each score on the reference card is red or blue, for the corner the judge gave the round to. The colour changes as soon as you pick another score.
+Judging practice, Tracking the panel chart: a new Decision line shows who would have won, and by what score, if the bout had ended after each round. The line that was called Consensus is now called Average (the average of the judges' cards) and is dotted.
