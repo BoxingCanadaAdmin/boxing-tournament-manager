@@ -1,4 +1,6 @@
-Judging practice: "All judges" shows each judge's name instead of an anonymous code.
+Competitions fits the phone: nothing to zoom, nothing to scroll sideways.
 
-- The names are in the judges' table, on each judge's page, in the chart and in the CSV download, for NSO staff and NSO Administrators.
-- Judges still see only their own scores.
+- Public pages: events, draw sheets, schedule, results and medals are laid out for the width of a phone. Draw sheets open with one category at a time.
+- 24-hour pre-bout form: each question has its Yes and No beside it, so the form is about half as long.
+- Judging practice and sanction requests: larger fields and buttons, and the tabs share one switch.
+- Actions that were text links are now buttons.
