@@ -1,1 +1,1 @@
-Adding a boxer or an official from the Member Portal no longer offers former members, who are in the portal only for their old boxing book (Member Portal 0.29.0).
+Judging practice, the button under the video: before round 1 it is a green "Begin Round 1" button, and between rounds the "Skip the break" button is green for everyone. During a round, only NSO Administrators get "Skip to the end of round" (white); everyone else gets a white "Pause video" / "Play video" button and can't skip ahead.
