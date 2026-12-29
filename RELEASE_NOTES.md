@@ -1,1 +1,1 @@
-Judging practice, the button under the video: before round 1 it is a green "Begin Round 1" button, and between rounds the "Skip the break" button is green for everyone. During a round, only NSO Administrators get "Skip to the end of round" (white); everyone else gets a white "Pause video" / "Play video" button and can't skip ahead.
+Judging practice: the green "Begin Round 1" and "Skip the break" buttons now turn a darker green when the mouse is over them, instead of turning white (which hid their white text).
