@@ -1,1 +1,1 @@
-Judging practice: the green "Begin Round 1" and "Skip the break" buttons now turn a darker green when the mouse is over them, instead of turning white (which hid their white text).
+Competitions in French: about 400 texts that still showed in English when French is chosen now show in French, on every tab, the public pages, the supervisor and announcer screens, the judge tablets and the messages that appear when something goes wrong. The names of the browser tabs are in French too.
